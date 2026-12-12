@@ -13,7 +13,10 @@ python -m unittest test_envdiff.py
 ```
 
 ## Need the Visual Offline App + Screen-Share Mask + CSPRNG Secret Generator?
-Get the single-file HTML **Offline .env & Config Security Hardener** (EN/KR UI, `.env.example` sanitizer, Screen-Share Mask toggle, and `crypto.getRandomValues` key generator) on Gumroad (`$6`) — link will be updated upon store release.
+Get the single-file HTML **Offline .env & Config Security Hardener** (EN/KR UI, `.env.example` sanitizer, Screen-Share Mask toggle, and `crypto.getRandomValues` key generator):
+- Gumroad ($6): https://jjht77user.gumroad.com/l/oykji
+- Itch.io ($6): https://leeyullsstudio.itch.io/offline-env-security-hardener
 
 ## License
 MIT
+
